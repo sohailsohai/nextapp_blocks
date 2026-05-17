@@ -11,6 +11,7 @@ export default function Listings() {
             <li><Link href="/about">About</Link></li>
             <li><Link href="/listings">Listings</Link></li>
             <li><Link href="/contact">Contact</Link></li>
+            <li><Link href="/admin">Admin</Link></li>
           </ul>
         </nav>
       </header>

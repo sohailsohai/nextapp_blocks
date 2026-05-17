@@ -11,7 +11,9 @@
   "dependencies": {
     "next": "16.2.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "sqlite": "^4.1.0",
+    "sqlite3": "^5.1.6"
   },
   "devDependencies": {
     "eslint": "^9",
